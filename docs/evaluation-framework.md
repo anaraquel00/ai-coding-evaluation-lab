@@ -20,12 +20,12 @@ Evaluate candidate code against an explicit task contract, not how convincing th
 | Criterion | 0 | 1 | 2 |
 | --- | --- | --- | --- |
 | Basic functional behavior (T01–T04) | 0–1 pass | 2–3 pass | All four pass |
-| First-occurrence order (T05) | Fails | Untested or inconclusive | Passes |
+| First-occurrence order (T05) | Fails | Not applicable (binary criterion) | Passes |
 | Input validation (T06–T07) | Neither passes | One passes | Both pass |
-| Input immutability (T08) | Fails | Untested or inconclusive | Passes |
+| Input immutability (T08) | Fails | Not applicable (binary criterion) | Passes |
 | Maintainability (human review) | Major readability or complexity issue with justification | Minor issues with justification | Clear, appropriate implementation with justification |
 
-For unexecuted or inconclusive automated criteria, record UNKNOWN instead of inferring a definitive score; any provisional point for an inconclusive single-test criterion is not a verified result. Do not report a final total until all five criteria have evidence. Maintainability is an explicitly subjective human judgment. Scores are task-specific; do not generalize to model capability.
+For unexecuted or inconclusive automated criteria, record UNKNOWN instead of assigning points. Binary criteria use only 0 or 2 after execution; 1 is not an available score for them. Do not report a final total until all five criteria have evidence. Maintainability is an explicitly subjective human judgment. Scores are task-specific; do not generalize to model capability.
 
 ## Acceptance gate
 
