@@ -4,11 +4,22 @@ An independent laboratory for evaluating AI coding assistance with reproducible 
 
 ## Current status
 
-Repository foundation only. The repository currently contains governance and documentation files, with no application implementation or validated feature claims.
+First evaluation exercise: original synthetic coding candidates and a runnable contract test suite. Human evaluation is pending; no real model benchmark or professional assessment result is claimed.
 
 ## Scope
 
-Planned work includes synthetic evaluation tasks, structured observations, and validation evidence. Results will describe what was actually run and observed; no benchmark scores or assistant capabilities are claimed by this foundation.
+The lab separates task requirements, candidate code, automated evidence and human judgments. The first task uses fictional candidate responses authored for this repository, not outputs attributed to real models.
+
+## Getting started
+
+Requires Node.js 22 or later (verified with 22.16.0). No package installation, network access or commercial infrastructure is required.
+
+1. Read the [evaluation framework and rubric](docs/evaluation-framework.md).
+2. Read [Task 001 — Label normalization](tasks/001-label-normalization/README.md).
+3. Review both candidate files independently, record your initial findings, and only then run the tests.
+4. Complete the [human evaluation report template](tasks/001-label-normalization/report-template.md) in your own words.
+
+Both candidates deliberately contain defects. Nonzero test exits are expected for the exercise; they are not a passing product release. The author's verification is separate from the learner's independent assessment.
 
 ## Working principles
 
